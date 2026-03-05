@@ -1,0 +1,179 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #eef2ff 0%, #f0f9ff 100%);
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.chat-container {
+  width: min(900px, 100%);
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+}
+
+.header h1 {
+  margin: 0;
+  color: #1e3a8a;
+}
+
+.subtitle {
+  color: #475569;
+  margin-top: 8px;
+}
+
+.student-row,
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+input {
+  flex: 1;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.send-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.quick-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+
+.chip {
+  background: #e0e7ff;
+  color: #1e3a8a;
+  border: 1px solid #c7d2fe;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.chip:hover {
+  background: #c7d2fe;
+}
+
+.messages-box {
+  height: 380px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px;
+  background: #f8fafc;
+}
+
+.message {
+  margin-bottom: 12px;
+  line-height: 1.5;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.message-label {
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.assistant-content {
+  display: grid;
+  gap: 8px;
+}
+
+.assistant-content p {
+  margin: 0;
+}
+
+.assistant-content ul,
+.assistant-content ol {
+  margin: 6px 0 0;
+  padding-left: 20px;
+}
+
+.assistant-content li {
+  margin: 4px 0;
+}
+
+.section-card {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid transparent;
+}
+
+.section-card h3 {
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.section-card.concept {
+  background: #dbeafe;
+  border-color: #93c5fd;
+}
+
+.section-card.example {
+  background: #dcfce7;
+  border-color: #86efac;
+}
+
+.section-card.steps {
+  background: #fef9c3;
+  border-color: #fde047;
+}
+
+.section-card.answer {
+  background: #ede9fe;
+  border-color: #c4b5fd;
+}
+
+.section-card.practice {
+  background: #ffedd5;
+  border-color: #fdba74;
+}
+
+.section-card.default {
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+}
+
+.message.user {
+  background: #dbeafe;
+  border: 1px solid #bfdbfe;
+}
+
+.message.assistant {
+  background: #ecfeff;
+  border: 1px solid #bae6fd;
+}

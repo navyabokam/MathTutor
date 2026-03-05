@@ -1,0 +1,60 @@
+:root {
+  --primary: #4f46e5;
+  --secondary: #6366f1;
+  --accent: #f59e0b;
+  --bg: #f9fafb;
+  --card: #ffffff;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --success: #4caf50;
+  --error: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.page-bg {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #eef2ff 0%, #f9fafb 50%, #ffffff 100%);
+}
+
+.app-container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.center-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.page-section {
+  padding: 28px 0;
+}
+
+.sticky-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+@media (max-width: 768px) {
+  .page-section {
+    padding: 20px 0;
+  }
+}

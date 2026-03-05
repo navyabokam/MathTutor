@@ -1,0 +1,13 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Keep sample env files
+!.env.example
+!**/.env.example
